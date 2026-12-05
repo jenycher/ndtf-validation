@@ -35,10 +35,12 @@ npm run start:dev
 Сервер на порту 3000.
 
 ## Демо-эндпоинты
+Базовый адрес после запуска: `http://localhost:3000`. Проверить можно, открыв GET-маршруты в браузере и отправив POST-запрос из Postman/Insomnia (или curl).
+
 | Метод | Маршрут | Проверяет |
 |---|---|---|
-| GET | `/ping` | обёртка success (задание 1) |
-| GET | `/users/1` и `/users/abc` | Pipe для params (задание 2) |
-| GET | `/search?q=rx` и `/search` | Pipe для query (задание 2) |
-| POST | `/users` (валидное и невалидное body) | class-validator + DTO (задание 3) |
-| GET | `/error` | обёртка fail и Exception Filter (задания 1, 4) |
+| GET | `http://localhost:3000/ping` | обёртка success (задание 1) |
+| GET | `http://localhost:3000/users/1` и `http://localhost:3000/users/abc` | Pipe для params (задание 2) |
+| GET | `http://localhost:3000/search?q=rx` и `http://localhost:3000/search` | Pipe для query (задание 2) |
+| POST | `http://localhost:3000/users` (валидное и невалидное body) | class-validator + DTO (задание 3) |
+| GET | `http://localhost:3000/error` | обёртка fail и Exception Filter (задания 1, 4) |
